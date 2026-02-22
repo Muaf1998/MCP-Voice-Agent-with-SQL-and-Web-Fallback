@@ -1,0 +1,10 @@
+mcp
+langchain
+langchain-community
+langchain-core
+langchain-ollama
+duckduckgo-search
+openai-whisper
+pyaudio
+sounddevice
+numpy
